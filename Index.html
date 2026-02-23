@@ -1,0 +1,297 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <title>AKPA Getaways</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #333;
+      padding: 15px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    /* Header */
+    .header {
+      padding: 80px 20px;
+      color: white;
+      text-align: center;
+      position: relative;
+      background-image: 
+        url("c:/Users/betia/Downloads/02.jpg"),
+        url("c:/Users/betia/Downloads/01.jpg");
+      background-repeat: no-repeat, no-repeat;
+      background-position: left center, right center;
+      background-size: 50% 100%, 50% 100%;
+      background-blend-mode: overlay;
+    }
+
+    .header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0, 0, 0, 0.4);
+      z-index: 0;
+    }
+
+    .header h1, .header p {
+      position: relative;
+      z-index: 1;
+    }
+
+    .header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: left;
+      flex: 1;
+    }
+
+    .section {
+      margin-bottom: 60px;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .section h5 {
+      text-align: center;
+      color: #666;
+      margin-bottom: 25px;
+      font-weight: normal;
+    }
+
+    .section img {
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      display: block;
+      margin: 0 auto 20px;
+      border-radius: 10px;
+    }
+
+    .section p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .about {
+      background-color: #f2f2f2;
+      padding: 40px;
+      border-radius: 8px;
+    }
+
+    .image-box {
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 4 / 5;
+      margin: 0 auto 20px;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Galleries */
+    .accom-gallery,
+    .transport-gallery,
+    .concierge-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .accom-gallery img,
+    .transport-gallery img,
+    .concierge-gallery img {
+      width: 200px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .accom-gallery img:hover,
+    .transport-gallery img:hover,
+    .concierge-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #333;
+      color: white;
+      padding: 20px 10px;
+      text-align: center;
+      font-size: 0.9em;
+      border-top: 4px solid #555;
+    }
+
+    .footer a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 28px;
+      }
+      .header {
+        background-position: center center, center center;
+        background-size: cover, cover;
+        padding: 50px 15px;
+      }
+      .section img {
+        max-width: 100%;
+        border-radius: 12px;
+      }
+      .accom-gallery img,
+      .transport-gallery img,
+      .concierge-gallery img {
+        width: 45%;
+        margin-bottom: 15px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="file:///C:/Users/betia/OneDrive/Documents/Website/AKPA%20GETAWAYS%20TEST.html">Home</a>
+    <a href="file:///C:/Users/betia/OneDrive/Documents/Website/services.html">Services</a>
+    <a href="file:///C:/Users/betia/OneDrive/Documents/Website/contact.html">Contact</a>
+    <a href="file:///C:/Users/betia/OneDrive/Documents/Website/about.html">About</a>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>WELCOME TO AKPA GETAWAYS</h1>
+    <p>Experience Luxury Like Never Before</p>
+  </div>
+
+  <div class="container">
+
+    <!-- About -->
+    <div class="section about">
+      <h2>About AKPA Getaways</h2>
+      <p>
+        AKPA Getaways was created to redefine travel by combining comfort,
+        convenience, and personalized service. Our mission is to deliver
+        unforgettable experiences through luxury accommodations, dependable
+        transportation, and world-class concierge support.
+      </p>
+    </div>
+
+    <!-- Luxury Accommodations -->
+    <div class="section">
+      <h2>Luxury Accommodations</h2>
+      <h5>Comfort, elegance, and unforgettable stays</h5>
+
+      <div class="accom-gallery">
+        <img src="c:/Users/betia/Downloads/Luxury04.jpg" alt="Luxury Accommodation 1">
+        <img src="c:/Users/betia/Downloads/Luxury03.jpg" alt="Luxury Accommodation 2">
+        <img src="c:/Users/betia/Downloads/Luxury05.jpg" alt="Luxury Accommodation 3">
+        <img src="c:/Users/betia/Downloads/Luxury06.webp" alt="Luxury Accommodation 4">
+      </div>
+
+      <p>
+        Our luxury accommodations are carefully selected to provide exceptional
+        comfort and style. From private retreats to premium resorts, each stay
+        offers upscale amenities such as spa services, indoor pools, fine dining,
+        and breathtaking locations. Every detail is designed to ensure relaxation,
+        elegance, and a truly memorable experience.
+      </p>
+    </div>
+
+    <!-- Transportation -->
+    <div class="section">
+      <h2>Transportation</h2>
+      <h5>Safe, reliable, and stress-free travel</h5>
+      <p>
+        Our transportation services provide safe, punctual, and comfortable
+        travel for every journey. With professional drivers and well-maintained
+        vehicles, we ensure seamless airport transfers, private trips, and group
+        travel. Reliability and customer comfort are at the heart of everything
+        we do.
+      </p>
+
+      <div class="transport-gallery">
+        <img src="c:/Users/betia/Downloads/Moun02.jpg" alt="Transportation 1">
+        <img src="c:/Users/betia/Downloads/Mountain03.jpg" alt="Transportation 2">
+        <img src="c:/Users/betia/Downloads/Mountain02.jpg" alt="Transportation 3">
+        <img src="c:/Users/betia/Downloads/WebImage 4.jpg" alt="Transportation 4">
+      </div>
+    </div>
+
+    <!-- Concierge Services -->
+    <div class="section">
+      <h2>Concierge Services</h2>
+      <h5>Personalized assistance, just a call away</h5>
+      <p>
+        Our concierge services are designed to handle the details so you can
+        enjoy the journey. From booking reservations and planning activities to
+        answering questions and making special arrangements, our team is always
+        available to provide personalized, professional support tailored to your
+        needs.
+      </p>
+
+      <div class="concierge-gallery">
+        <img src="c:/Users/betia/Downloads/con01.jpg" alt="Concierge Service 1">
+        <img src="c:/Users/betia/Downloads/con02.jpg" alt="Concierge Service 2">
+        <img src="c:/Users/betia/Downloads/con03.jpg" alt="Concierge Service 3">
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    &copy; 2026 <strong>Akpa Getaways</strong>. All rights reserved. 
+    <br>
+    Designed with ❤️ for luxury travel experiences.
+  </div>
+
+</body>
+</html>
